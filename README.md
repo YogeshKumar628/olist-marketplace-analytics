@@ -73,10 +73,12 @@ Repeat purchase on this marketplace is close to random with respect to everythin
 - **Late** means the order arrived on a later calendar day than promised. Promised dates are stored at midnight, so a naive "arrived after the promised timestamp" rule flags orders delivered during the promised day itself. That rule gave 8.1%; the corrected rate is 6.8%.
 - 8 unrecorded deliveries excluded from delivery analysis: 8 orders marked "delivered" lacked an actual customer delivery timestamp and were omitted from delivery duration calculations, leaving 93,350 evaluated customers in the delivery retention cohort
 - **Welch's t-test** is used rather than Student's because the two groups differ greatly in size and variance.
-- **Cohen's d is reported alongside p-values.** At n of roughly 95,000 almost any difference is statistically significant, so effect size is what indicates whether a finding matters.
+- **Cohen's d is reported alongside p-values.** At n of roughly 95,000, almost any difference is statistically significant, so effect size is what indicates whether a finding matters.
 - **Missing review scores are never imputed.** A customer who chose not to review is different information from a low score. 646 orders have no review and are excluded from review analysis only.
-- **Equal observation windows.** The retention comparison includes only customers whose first purchase left a full 180 days before the data ends, so every customer had the same opportunity to return.
-- **This analysis is observational.** It establishes strong, consistent association, not causation.
+- **Equal observation windows.** The retention comparison includes only customers whose first purchase occurred at least 180 days before the data ends, so every customer had the same opportunity to return.
+- **This analysis is observational.** It establishes a strong, consistent association, not causation.
+
+<img width="2881" height="1924" alt="olist_tableau_portfolio_final (1)" src="https://github.com/user-attachments/assets/0243a99d-e728-4422-97eb-e0961d82e75e" />
 
 ## Repository
 
